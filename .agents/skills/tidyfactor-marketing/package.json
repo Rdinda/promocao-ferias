@@ -1,0 +1,67 @@
+{
+  "name": "@alwkala/tidyfactor-marketing",
+  "version": "1.1.1",
+  "description": "TidyFactor Marketing — AI Direct-Response Marketing, Pillar-Cluster SEO & Multi-Channel Growth Engine with Contextual Decision Layer (CDL)",
+  "main": "SKILL.md",
+  "bin": {
+    "tidyfactor-marketing": "./bin/create-kit.js",
+    "add-skill": "./bin/add-skill.js",
+    "remove-skill": "./bin/remove-skill.js"
+  },
+  "scripts": {
+    "validate": "python tools/validate_skill.py",
+    "build": "node tools/build-skill.js",
+    "release": "python ../tools/release_skill.py .",
+    "start": "node bin/create-kit.js",
+    "add-skill": "node bin/add-skill.js",
+    "remove-skill": "node bin/remove-skill.js"
+  },
+  "keywords": [
+    "tidyfactor",
+    "marketing",
+    "growth",
+    "direct-response",
+    "copywriting",
+    "seo",
+    "b2b-marketing",
+    "linkedin",
+    "retention",
+    "loyalty",
+    "pricing",
+    "cro",
+    "meta-ads",
+    "google-ads"
+  ],
+  "author": "TidyFactor & Alwkala <hello@tidyfactor.com> (https://alwkala.com)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TidyFactor/Marketing.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bugs": {
+    "url": "https://github.com/TidyFactor/Marketing/issues"
+  },
+  "homepage": "https://tidyfactor.com",
+  "files": [
+    "SKILL.md",
+    "references",
+    "bin",
+    "tools",
+    "assets",
+    "brand.json",
+    ".tidyfactor",
+    "AGENTS.md",
+    "SKILL-REGISTRY.md",
+    "VISION.md",
+    "README.md",
+    "README.ar.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
+}

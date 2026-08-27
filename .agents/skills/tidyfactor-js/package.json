@@ -1,0 +1,57 @@
+{
+  "name": "@alwkala/tidyfactor-js",
+  "version": "1.1.0",
+  "description": "TidyFactor Vanilla JS track — Framework-Free Reactive Vanilla SPA with Contextual Decision Layer (CDL)",
+  "main": "SKILL.md",
+  "bin": {
+    "tidyfactor-js": "bin/add-skill.js",
+    "add-skill": "bin/add-skill.js",
+    "add-js-skill": "bin/add-skill.js"
+  },
+  "keywords": [
+    "tidyfactor",
+    "vanilla-js",
+    "spa",
+    "reactive-state",
+    "client-routing",
+    "web-components",
+    "no-framework",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "cursor"
+  ],
+  "author": "TidyFactor & Alwkala <hello@tidyfactor.com> (https://alwkala.com)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TidyFactor/JS.git"
+  },
+  "scripts": {
+    "validate": "python tools/validate_skill.py",
+    "build": "node tools/build-skill.js",
+    "release": "python ../tools/release_skill.py ."
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "SKILL.md",
+    "references",
+    "memory",
+    "templates",
+    "scripts",
+    "tools",
+    "assets",
+    "bin",
+    "brand.json",
+    ".tidyfactor",
+    "AGENTS.md",
+    "SKILL-REGISTRY.md",
+    "VISION.md",
+    "README.md",
+    "README.ar.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
+}

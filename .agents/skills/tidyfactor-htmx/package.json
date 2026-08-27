@@ -1,0 +1,55 @@
+{
+  "name": "@alwkala/tidyfactor-htmx",
+  "version": "1.1.0",
+  "description": "TidyFactor HTMX track — Server-Driven Hypermedia Interactivity with Contextual Decision Layer (CDL)",
+  "main": "SKILL.md",
+  "bin": {
+    "tidyfactor-htmx": "bin/add-skill.js",
+    "add-skill": "bin/add-skill.js",
+    "add-htmx-skill": "bin/add-skill.js"
+  },
+  "keywords": [
+    "tidyfactor",
+    "htmx",
+    "hypermedia",
+    "server-rendered",
+    "spa-alternative",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "cursor"
+  ],
+  "author": "TidyFactor & Alwkala <hello@tidyfactor.com> (https://alwkala.com)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TidyFactor/HTMX.git"
+  },
+  "scripts": {
+    "validate": "python tools/validate_skill.py",
+    "build": "node tools/build-skill.js",
+    "release": "python ../tools/release_skill.py ."
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "SKILL.md",
+    "references",
+    "memory",
+    "templates",
+    "scripts",
+    "tools",
+    "assets",
+    "bin",
+    "brand.json",
+    ".tidyfactor",
+    "AGENTS.md",
+    "SKILL-REGISTRY.md",
+    "VISION.md",
+    "README.md",
+    "README.ar.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
+}
